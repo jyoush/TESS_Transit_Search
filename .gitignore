@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+.env*
+.dacerc
+credentials.json
+secrets.json
+secrets.toml
+
+data/cache/
+data/shares/
+/results/search_check_controls.csv
