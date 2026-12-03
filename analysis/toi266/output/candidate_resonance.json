@@ -1,0 +1,230 @@
+{
+  "candidate_period_days": 5.839278,
+  "pairs": {
+    "b": {
+      "outer_period_days": 10.751014,
+      "period_ratio": 1.841154676999451,
+      "commensurabilities": [
+        {
+          "p": 2,
+          "q": 1,
+          "order": 1,
+          "delta": -0.07942266150027455,
+          "super_period_days": 67.68228234181517,
+          "angle_check": [
+            {
+              "inner_periapse_coefficient": 0,
+              "net_turns": 39.86885841748191,
+              "span_turns": 39.86885841748191,
+              "circulates_in_run": true
+            },
+            {
+              "inner_periapse_coefficient": 1,
+              "net_turns": 39.86591061716297,
+              "span_turns": 39.86591061716297,
+              "circulates_in_run": true
+            }
+          ]
+        },
+        {
+          "p": 5,
+          "q": 3,
+          "order": 2,
+          "delta": 0.10469280619967058,
+          "super_period_days": 20.538209625397982,
+          "angle_check": [
+            {
+              "inner_periapse_coefficient": 0,
+              "net_turns": -131.69933555303405,
+              "span_turns": 131.69933555303405,
+              "circulates_in_run": true
+            },
+            {
+              "inner_periapse_coefficient": 1,
+              "net_turns": -131.70228335335312,
+              "span_turns": 131.70228335335312,
+              "circulates_in_run": true
+            },
+            {
+              "inner_periapse_coefficient": 2,
+              "net_turns": -131.70523115367197,
+              "span_turns": 131.70523115367197,
+              "circulates_in_run": true
+            }
+          ]
+        },
+        {
+          "p": 11,
+          "q": 6,
+          "order": 5,
+          "delta": 0.0042661874542460065,
+          "super_period_days": 229.09563153821566,
+          "angle_check": [
+            {
+              "inner_periapse_coefficient": 0,
+              "net_turns": -12.0927603005868,
+              "span_turns": 12.0927603005868,
+              "circulates_in_run": true
+            },
+            {
+              "inner_periapse_coefficient": 1,
+              "net_turns": -12.095708100905773,
+              "span_turns": 12.095708100905773,
+              "circulates_in_run": true
+            },
+            {
+              "inner_periapse_coefficient": 2,
+              "net_turns": -12.098655901224754,
+              "span_turns": 12.098655901224754,
+              "circulates_in_run": true
+            },
+            {
+              "inner_periapse_coefficient": 3,
+              "net_turns": -12.1016037015437,
+              "span_turns": 12.1016037015437,
+              "circulates_in_run": true
+            },
+            {
+              "inner_periapse_coefficient": 4,
+              "net_turns": -12.104551501862682,
+              "span_turns": 12.104551501862682,
+              "circulates_in_run": true
+            },
+            {
+              "inner_periapse_coefficient": 5,
+              "net_turns": -12.10749930218165,
+              "span_turns": 12.10749930218165,
+              "circulates_in_run": true
+            }
+          ]
+        }
+      ]
+    },
+    "c": {
+      "outer_period_days": 19.6055,
+      "period_ratio": 3.357521255196276,
+      "commensurabilities": [
+        {
+          "p": 2,
+          "q": 1,
+          "order": 1,
+          "delta": 0.6787606275981379,
+          "super_period_days": 14.442131145243367,
+          "angle_check": [
+            {
+              "inner_periapse_coefficient": 0,
+              "net_turns": -187.10412153939322,
+              "span_turns": 187.10412153939322,
+              "circulates_in_run": true
+            },
+            {
+              "inner_periapse_coefficient": 1,
+              "net_turns": -187.10669672958494,
+              "span_turns": 187.10669672958494,
+              "circulates_in_run": true
+            }
+          ]
+        },
+        {
+          "p": 3,
+          "q": 1,
+          "order": 2,
+          "delta": 0.11917375173209188,
+          "super_period_days": 54.837299083761586,
+          "angle_check": [
+            {
+              "inner_periapse_coefficient": 0,
+              "net_turns": -49.28488701741612,
+              "span_turns": 49.28488701741612,
+              "circulates_in_run": true
+            },
+            {
+              "inner_periapse_coefficient": 1,
+              "net_turns": -49.2874622076079,
+              "span_turns": 49.2874622076079,
+              "circulates_in_run": true
+            },
+            {
+              "inner_periapse_coefficient": 2,
+              "net_turns": -49.290037397799665,
+              "span_turns": 49.290037397799665,
+              "circulates_in_run": true
+            }
+          ]
+        },
+        {
+          "p": 10,
+          "q": 3,
+          "order": 7,
+          "delta": 0.007256376558882671,
+          "super_period_days": 270.1830568040189,
+          "angle_check": [
+            {
+              "inner_periapse_coefficient": 0,
+              "net_turns": -10.03542653027055,
+              "span_turns": 10.03542653027055,
+              "circulates_in_run": true
+            },
+            {
+              "inner_periapse_coefficient": 1,
+              "net_turns": -10.038001720462367,
+              "span_turns": 10.038001720462367,
+              "circulates_in_run": true
+            },
+            {
+              "inner_periapse_coefficient": 2,
+              "net_turns": -10.040576910654131,
+              "span_turns": 10.040576910654131,
+              "circulates_in_run": true
+            },
+            {
+              "inner_periapse_coefficient": 3,
+              "net_turns": -10.043152100845866,
+              "span_turns": 10.043152100845866,
+              "circulates_in_run": true
+            },
+            {
+              "inner_periapse_coefficient": 4,
+              "net_turns": -10.04572729103765,
+              "span_turns": 10.04572729103765,
+              "circulates_in_run": true
+            },
+            {
+              "inner_periapse_coefficient": 5,
+              "net_turns": -10.048302481229431,
+              "span_turns": 10.048302481229431,
+              "circulates_in_run": true
+            },
+            {
+              "inner_periapse_coefficient": 6,
+              "net_turns": -10.050877671421173,
+              "span_turns": 10.051247989600679,
+              "circulates_in_run": true
+            },
+            {
+              "inner_periapse_coefficient": 7,
+              "net_turns": -10.053452861612895,
+              "span_turns": 10.054846601851052,
+              "circulates_in_run": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "integration": {
+    "rebound_version": "5.2.3",
+    "integrator": "IAS15",
+    "duration_days": 2701.830568040189,
+    "samples": 2995,
+    "stellar_mass_solar": 0.91,
+    "assumed_initial_eccentricity": 0.02,
+    "assumed_initial_periapse_arguments_degrees": 0,
+    "assumed_nodes_degrees": 0,
+    "masses_earth": {
+      "candidate": 3.0,
+      "b": 7.39,
+      "c": 9.0
+    }
+  }
+}

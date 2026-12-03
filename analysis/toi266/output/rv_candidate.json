@@ -1,0 +1,132 @@
+{
+  "radvel_version": "1.6.7",
+  "seed": 266,
+  "candidate": {
+    "period_days": 5.839278275633642,
+    "transit_btjd": 1387.257678650999
+  },
+  "points": {
+    "hires": 94,
+    "espresso": 26
+  },
+  "jitter_m_s": {
+    "hires": 3.1048001070917985,
+    "espresso": 1.3285606107153431
+  },
+  "period_range_days": [
+    2.0,
+    100.0
+  ],
+  "frequencies": 5995,
+  "white_noise_trials_per_search": 10000,
+  "periodogram": {
+    "joint": {
+      "strongest_peak": {
+        "period_days": 10.751014,
+        "power": 0.3234558629107253,
+        "global_fap": 9.999000099990002e-05
+      },
+      "probes": {
+        "5.3 d": {
+          "period_days": 5.3,
+          "power": 0.0014134092731826959,
+          "global_fap": 1.0
+        },
+        "candidate": {
+          "period_days": 5.839278275633642,
+          "power": 0.01468023392046551,
+          "global_fap": 1.0
+        },
+        "b": {
+          "period_days": 10.751014,
+          "power": 0.3234558629107253,
+          "global_fap": 9.999000099990002e-05
+        },
+        "c": {
+          "period_days": 19.60562,
+          "power": 0.3150091794911722,
+          "global_fap": 9.999000099990002e-05
+        }
+      },
+      "thresholds": {
+        "0.1": 0.15441986925283574,
+        "0.05": 0.1670105938424097,
+        "0.01": 0.1910099356068389
+      }
+    },
+    "residual": {
+      "strongest_peak": {
+        "period_days": 26.05140694994129,
+        "power": 0.1942942157267102,
+        "global_fap": 0.009599040095990401
+      },
+      "probes": {
+        "5.3 d": {
+          "period_days": 5.3,
+          "power": 0.016959798993034216,
+          "global_fap": 1.0
+        },
+        "candidate": {
+          "period_days": 5.839278275633642,
+          "power": 0.03636055888154663,
+          "global_fap": 1.0
+        },
+        "b": {
+          "period_days": 10.751014,
+          "power": 0.0005688375140751214,
+          "global_fap": 1.0
+        },
+        "c": {
+          "period_days": 19.60562,
+          "power": 0.009821537292855786,
+          "global_fap": 1.0
+        }
+      },
+      "thresholds": {
+        "0.1": 0.1585150516326429,
+        "0.05": 0.16898225785933996,
+        "0.01": 0.19369162164592088
+      }
+    }
+  },
+  "posterior": {
+    "signed_k_m_s_median_minus_plus": [
+      0.6817449713618782,
+      0.343485663441236,
+      0.3472157243061915
+    ],
+    "signed_k_probability_above_zero": 0.9769363636363636,
+    "nonnegative_k_prior_m_s": [
+      0,
+      20
+    ],
+    "stellar_mass_solar_mean_sd": [
+      0.91,
+      0.06
+    ],
+    "samples_signed": 220000,
+    "samples_nonnegative": 210000,
+    "percentiles": [
+      50,
+      95,
+      99.7
+    ],
+    "k_m_s": [
+      0.6867678064464583,
+      1.2500583512647827,
+      1.640615119266905
+    ],
+    "m_sin_i_earth": [
+      1.8133056999989683,
+      3.314931452141374,
+      4.378913512282283
+    ],
+    "radius_earth_median_minus_plus": [
+      1.3421553439418676,
+      0.10457795698617267,
+      0.10598705895876437
+    ],
+    "earthlike_reference_mass_earth": 3.0,
+    "earthlike_reference_k_m_s": 1.1344859565042005
+  }
+}

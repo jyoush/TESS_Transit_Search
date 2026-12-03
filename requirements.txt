@@ -1,0 +1,16 @@
+# Python 3.12 (Linux). See README for version provenance.
+numpy==2.2.6
+scipy==1.18.1
+astropy==6.1.7
+matplotlib==3.10.9
+pandas==2.3.3
+scikit-learn==1.9.1
+joblib==1.5.3
+pytest==9.2.0
+torch==2.13.0
+xgboost==3.4.1
+lightgbm==4.7.0
+catboost==1.2.10
+emcee==3.1.6
+radvel==1.6.7
+rebound==5.2.3

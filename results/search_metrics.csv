@@ -1,0 +1,8 @@
+sample,detections,known_signals,injected_signals,null_signals,roc_auc,threshold,known_kept,null_kept,injected_kept,weak_injected_kept,weak_roc_auc,real_signals,already_catalogued,candidates,expected_false_alarms,null_detections
+real-signal model,70058,3725,21586,44747,0.991665,0.979787,0.871678,0.00100565,0.815343,0.615607,0.975355,,,,,
+without the network score,70058,3725,21586,44747,0.991053,0.98411,0.825235,0.00100565,0.766423,0.545053,0.97368,,,,,
+without the follow-up tests,70058,3725,21586,44747,0.990737,0.985515,0.814228,0.00100565,0.748587,0.523631,0.97264,,,,,
+without tests or fake planets,70058,3725,21586,44747,0.97669,0.811099,0.85557,0.00100565,0.574771,0.275587,0.935598,,,,,
+trained on fake planets only,70058,3725,21586,44747,0.985237,0.978127,0.334765,0.00100565,0.791068,0.596396,0.973263,,,,,
+hosts,2306,,,,,,,,,,,133,124,9,5,2467
+field,42188,,,,,,,,,,,493,459,34,40,42280

@@ -1,0 +1,15 @@
+sample,snr_injected,planets,found,found_and_kept
+injected field,"(5, 6]",5927,0.0506,0.0138
+injected field,"(6, 7]",4996,0.104,0.0434
+injected field,"(7, 8]",4491,0.189,0.104
+injected field,"(8, 10]",7212,0.319,0.215
+injected field,"(10, 12]",6010,0.423,0.338
+injected field,"(12, 15]",7307,0.507,0.44
+injected field,"(15, 20]",9129,0.566,0.518
+injected hosts,"(5, 6]",1624,0.0443,0.0142
+injected hosts,"(6, 7]",1382,0.0883,0.0355
+injected hosts,"(7, 8]",1231,0.22,0.123
+injected hosts,"(8, 10]",2016,0.416,0.296
+injected hosts,"(10, 12]",1684,0.639,0.534
+injected hosts,"(12, 15]",2053,0.766,0.692
+injected hosts,"(15, 20]",2622,0.858,0.824
