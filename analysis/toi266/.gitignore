@@ -1,0 +1,5 @@
+*.fits
+*.npz
+*.npy
+/output/*.pdf
+/output/*.png
